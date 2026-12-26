@@ -48,6 +48,7 @@ export default defineConfig({
         ...devices['Desktop Chrome'],
         viewport: {width: 1900, height: 1080}
       },
+      
     },
 
     /*
